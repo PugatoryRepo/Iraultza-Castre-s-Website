@@ -1,8 +1,17 @@
+body{
+    background-color: pink;
+}
+
+
 h1 {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    color: skyblue;
     
     margin-bottom: 5px;
     margin-left: 500px;
+}
+
+.links{
+    margin-left: 400px;
+    
 }
 
