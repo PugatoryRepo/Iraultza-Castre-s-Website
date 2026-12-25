@@ -6,12 +6,23 @@ body{
 h1 {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     
-    margin-bottom: 5px;
-    margin-left: 500px;
+    margin: 20px 500px;
+
+    font-size: xx-large;
+
+    color: blueviolet
 }
 
 .links{
     margin-left: 400px;
+    font-size: small;
+   
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+    margin: 40px;
     
 }
 
