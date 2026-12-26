@@ -13,15 +13,14 @@ h1 {
     color: blueviolet
 }
 
-.links{
-    margin-left: 400px;
-    font-size: small;
-   
+
+h2{
+    margin: 10px 0px 15px;
 }
 
 p{
     font-family: 'Times New Roman', Times, serif;
-    font-size: medium;
+    font-size: large;
     margin: 40px;
     
 }
