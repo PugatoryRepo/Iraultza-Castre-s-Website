@@ -1,24 +1,27 @@
-body{
-    background-color: pink;
-}
-
 
 h1 {
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     
-    margin: 20px 500px;
-
     font-size: xx-large;
 
     color: blueviolet
 }
+
+.links{
+    font-size: small;
+}
+
+body{
+    background-color: pink;
+}
+
 
 
 h2{
     margin: 10px 0px 15px;
 }
 
-p{
+main{
     font-family: 'Times New Roman', Times, serif;
     font-size: large;
     margin: 20px;
