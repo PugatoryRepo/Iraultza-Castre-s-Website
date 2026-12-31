@@ -18,26 +18,39 @@ body{
 
 
 h2{
-    margin: 10px 0px 15px;
+    margin: 10px 20px 15px;
 }
 
 main{
+
     font-family: 'Times New Roman', Times, serif;
     font-size: large;
     margin: 20px;
+
+}
+
+.container{
+    background-position: 10%;
+    text-indent: 2%;
+    float: left;
+    padding: 10px 20px 40px 30px;
+   
+
+}
+
+
+
+
+
+/*
+    Images' and descriptions of photos in CSS:
+*/
+
+img{
+    width: 50px;
 }
 
 .descriptions{
     font-family: 'Times New Roman', Times, serif;
     font-size:  small; 
-}
-
-
-
-/*
-    Images' CSS:
-*/
-
-img{
-    width: 50px;
 }
